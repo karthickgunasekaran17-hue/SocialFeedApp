@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "518247831647",
+    "project_id": "socialfeedapp-28c41",
+    "storage_bucket": "socialfeedapp-28c41.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:518247831647:android:4cc8f74d7e69b10554a3ea",
+        "android_client_info": {
+          "package_name": "com.example.socialfeedapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgPcVVM8uMXHoNwlaCzC1qBuPf2CTkocs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
